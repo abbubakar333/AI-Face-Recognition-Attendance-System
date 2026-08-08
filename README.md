@@ -1,8 +1,8 @@
 # AI-Face-Recognition-Attendance-System
 Face recognition attendance system using Python and OpenCV
-# AI Face Recognition Attendance System
 
-This project is built using Python and OpenCV to automatically mark attendance using face recognition.
+# AI Face Recognition Attendance System
+A real-time attendance system that uses face recognition to identify registered individuals and automatically record their attendance with date and time.
 
 ## Features
 
@@ -16,12 +16,21 @@ This project is built using Python and OpenCV to automatically mark attendance u
 * Python
 * OpenCV
 * NumPy
+* pandas
 
-## How to Run
+## How it works
 
-1. Run capture_faces.py to collect data
-2. Run train_model.py to train model
-3. Run recognize.py to start attendance system
+Register/Capture Faces
+       ↓
+Train Face Recognition Model
+       ↓
+Detect Face Through Camera
+       ↓
+Recognize Person
+       ↓
+Mark Attendance
+       ↓
+Save Attendance Record
 
 
 📊 Output
